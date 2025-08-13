@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright-mcp__browser_navigate",
+      "mcp__playwright-mcp__browser_click",
+      "mcp__playwright-mcp__browser_network_requests",
+      "mcp__playwright-mcp__browser_navigate_back",
+      "mcp__playwright-mcp__browser_close",
+      "mcp__context7-mcp__resolve-library-id",
+      "mcp__context7-mcp__get-library-docs",
+      "mcp__exa__web_search_exa",
+      "mcp__supabase-mcp__list_projects",
+      "mcp__supabase-mcp__get_cost",
+      "mcp__supabase-mcp__confirm_cost",
+      "mcp__supabase-mcp__create_project",
+      "mcp__supabase-mcp__pause_project",
+      "mcp__supabase-mcp__get_project",
+      "mcp__supabase-mcp__apply_migration",
+      "mcp__supabase-mcp__execute_sql",
+      "mcp__supabase-mcp__get_project_url",
+      "mcp__supabase-mcp__get_anon_key",
+      "mcp__supabase-mcp__generate_typescript_types",
+      "mcp__server-sequential-thinking__sequentialthinking",
+      "mcp__supabase-mcp__list_tables",
+      "mcp__playwright-mcp__browser_snapshot",
+      "mcp__playwright-mcp__browser_type",
+      "mcp__playwright-mcp__browser_wait_for",
+      "mcp__playwright-mcp__browser_press_key",
+      "Bash(ccusage --help)",
+      "mcp__github__create_repository"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "server-sequential-thinking",
+    "context7-mcp",
+    "playwright-mcp",
+    "supabase-mcp",
+    "notion",
+    "github",
+    "exa"
+  ]
+}
